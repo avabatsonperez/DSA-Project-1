@@ -1,0 +1,9 @@
+2 4
+Compression can be tricky.
+But testing is important.
+This is only an example.
+Keep it simple.
+3
+32 105 128
+111 110 129
+101 120 130
